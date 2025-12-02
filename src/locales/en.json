@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "Home", "projects": "Projects", "services": "Services", "about": "About", "contact": "Contact", "book": "Book Now" },
+  "hero": { "title_1": "Building Dreams", "title_2": "Highest Standards", "subtitle": "Innovative real estate solutions.", "explore": "Explore", "contact_us": "Contact Us" },
+  "stats": { "projects": "Projects", "clients": "Clients", "experience": "Years", "awards": "Awards" },
+  "projects": { 
+    "title": "Latest Projects", 
+    "subtitle": "Discover finest units", 
+    "price_start": "Starts from", 
+    "currency": "EGP", 
+    "beds": "Beds", 
+    "baths": "Baths", 
+    "details": "Details", 
+    "view_all": "View All", 
+    "view_less": "View Less",
+    "status": { "under_construction": "Under Construction", "ready": "Ready", "phase_one": "Phase One" },
+    "modal": {
+      "features": "Project Features",
+      "feature_1": "Ultra Super Lux Finishes",
+      "feature_2": "Panoramic Green Views",
+      "feature_3": "24/7 Security Systems"
+    }
+  },
+  "features": { "title": "Why Us?", "f1_title": "Safety", "f1_desc": "Legal safety guaranteed.", "f2_title": "Modern Design", "f2_desc": "Latest trends.", "f3_title": "Payment Plans", "f3_desc": "Flexible plans.", "f4_title": "After Sales", "f4_desc": "Dedicated team." },
+  "guarantees": {
+    "title": "Our Guarantees",
+    "subtitle": "Your investment is safe with our comprehensive guarantees",
+    "items": {
+      "legal": { "title": "Legal Contracts", "desc": "All units are registered with documented legal contracts to ensure your rights." },
+      "time": { "title": "On-Time Delivery", "desc": "We adhere to strict schedules to deliver units on the agreed date." },
+      "quality": { "title": "Construction Quality", "desc": "We use the best construction materials and finishes for long durability." },
+      "warranty": { "title": "Maintenance Warranty", "desc": "We offer a comprehensive warranty on plumbing, electrical, and construction works." }
+    }
+  },
+  "contact": { "title": "Contact Us", "subtitle": "We are here to help.", "form_title": "Send Message", "info_phone": "Call", "info_email": "Email", "info_address": "Address", "address_val": "Fifth Settlement", "labels": { "name": "Name", "phone": "Phone", "email": "Email", "message": "Message", "send": "Send" }, "placeholders": { "name": "Name", "phone": "Phone", "email": "Email", "message": "Message" } },
+  "footer": { "desc": "Your trusted partner.", "quick_links": "Links", "follow_us": "Follow Us", "rights": "All rights reserved." }
+}
